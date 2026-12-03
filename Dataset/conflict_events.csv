@@ -1,0 +1,31 @@
+event_date,event_name,region,conflict_type,severity,notes
+2018-04-14,US/UK/France airstrikes on Syria,Middle East,Military Strike,3,Allied forces strike Syrian chemical weapons sites. Brief oil spike.
+2018-05-08,US withdraws from Iran nuclear deal (JCPOA),Middle East,Sanctions/Diplomacy,4,Trump exits JCPOA. Iran sanctions reimposed. Oil +3% same day.
+2018-11-04,US sanctions on Iran oil exports reinstated,Middle East,Sanctions,4,Full oil sanctions on Iran. Exemptions granted to 8 countries.
+2019-05-12,Gulf of Oman oil tanker attacks,Middle East,Maritime Attack,3,Four tankers sabotaged near UAE. Oil +2% intraday.
+2019-09-14,Drone attacks on Saudi Aramco Abqaiq facility,Middle East,Infrastructure Attack,5,Largest single disruption to global oil supply. Brent +15% in one day.
+2019-12-29,US airstrikes on Iran-backed militia in Iraq,Middle East,Military Strike,3,Escalation of US-Iran proxy conflict in Iraq.
+2020-01-03,US kills Iranian General Qasem Soleimani (drone strike),Middle East,Military Strike,4,Major escalation. Gold surged to 7-year high. Oil spiked then fell.
+2020-03-11,WHO declares COVID-19 a global pandemic,Global,Global Crisis,5,Oil demand collapse. Brent fell below $25. Gold volatile.
+2020-04-12,OPEC+ agree historic 9.7 million bbl/day production cut,Global,OPEC Decision,4,Largest ever OPEC+ cut. Oil stabilised. Gold held gains.
+2020-04-20,WTI crude oil futures go negative for first time in history,Global,Market Crisis,5,WTI May futures hit -$37.63/bbl due to storage overflow.
+2021-08-15,Taliban seize Kabul — Afghanistan falls,Central Asia,Military/Political,3,Limited direct market impact. Gold slight uptick on uncertainty.
+2021-11-01,Russia begins military buildup on Ukraine border,Eastern Europe,Military Buildup,3,Energy markets begin pricing risk premium. Gas prices surge in Europe.
+2022-02-24,Russia launches full-scale invasion of Ukraine,Eastern Europe,Active War,5,Brent >$100. Gold near $2000. EUR/USD drops sharply. RUB collapses.
+2022-03-02,Western nations impose sweeping sanctions on Russia (SWIFT),Global,Sanctions,5,USD/RUB hits historic high ~140. Global commodity shock.
+2022-03-08,Brent crude hits $139 — highest since 2008,Global,Market Crisis,5,Peak of energy crisis. EU debates Russian oil embargo.
+2022-06-05,EU agrees 6th sanctions package — partial oil embargo on Russia,Europe,Sanctions,4,Brent +2%. Continued pressure on Russian energy revenues.
+2022-09-26,Nord Stream pipelines sabotaged (underwater explosions),Northern Europe,Infrastructure Attack,4,European gas prices surge. Geopolitical tension escalates further.
+2022-10-05,OPEC+ announce 2 million bbl/day production cut,Global,OPEC Decision,4,Largest OPEC+ cut since COVID. Oil +2%. USD strengthened.
+2023-01-22,Russia-Ukraine war: Wagner Group captures Soledar,Eastern Europe,Active War,4,Continued conflict. Energy markets remain elevated.
+2023-04-02,OPEC+ surprise voluntary cut — 1.16 million bbl/day,Global,OPEC Decision,4,Brent +6% in one session. Market shock at surprise announcement.
+2023-06-04,Saudi Arabia announces additional 1 million bbl/day cut (July),Middle East,OPEC Decision,3,Oil +1.5%. Gold steady. USD slight uptick.
+2023-10-07,Hamas attacks Israel — Israel-Gaza war begins,Middle East,Active War,5,Gold hits highest level in months. Oil +4%. Safe-haven demand surge.
+2023-10-17,Hospital explosion in Gaza — regional escalation fears,Middle East,Active War,5,Gold near $2000. Oil volatile on Strait of Hormuz fears.
+2023-11-22,Houthi attacks on Red Sea shipping begin,Middle East/Red Sea,Maritime Attack,4,Shipping disruption. Oil transport costs surge. Brent elevated.
+2024-01-12,US/UK launch strikes on Houthi targets in Yemen,Middle East,Military Strike,4,Oil +1%. Gold safe-haven demand continues. Red Sea crisis deepens.
+2024-04-01,Iran-linked strike kills IRGC generals in Damascus,Middle East,Military Strike,4,Escalation risk spike. Gold +1.5%. Oil elevated.
+2024-04-14,Iran launches direct attack on Israel (300+ drones/missiles),Middle East,Direct Military Attack,5,Gold hits all-time high ~$2430. Oil +3%. USD safe-haven surge.
+2024-04-19,Israel retaliatory strike on Iran,Middle East,Military Strike,5,Markets spike then retreat as escalation did not worsen. Gold held gains.
+2024-07-31,Hamas leader Ismail Haniyeh assassinated in Tehran,Middle East,Assassination,4,Ceasefire talks collapse. Gold elevated. Oil +2% briefly.
+2024-11-19,Ukraine fires ATACMS missiles into Russian territory,Eastern Europe,Military Escalation,4,Major escalation marker. Gold +1%. Risk-off sentiment.
